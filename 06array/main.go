@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// array in go lang
 func main() {
 	fmt.Println("array dek lo iss ma ")
 

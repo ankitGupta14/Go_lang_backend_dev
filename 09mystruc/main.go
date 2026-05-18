@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// struct in go lang
 func main() {
 	fmt.Println("this is mystruc")
 	// no inhertaince in go lang

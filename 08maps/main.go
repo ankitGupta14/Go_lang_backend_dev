@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// maps in go lang
 func main() {
 	fmt.Println("This is maps function")
 

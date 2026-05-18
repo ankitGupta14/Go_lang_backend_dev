@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// slices in go lang
 func main() {
 
 	fmt.Println("ankit ")
