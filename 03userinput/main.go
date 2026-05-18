@@ -6,6 +6,7 @@ import (
 	"os"
 )
 
+// user input in go lang
 func main() {
 	welcome := "Welcome to user input golang!"
 	fmt.Println(welcome)
